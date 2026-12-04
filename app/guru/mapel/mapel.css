@@ -1,0 +1,696 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.mapel-app {
+  min-height: 100vh;
+  display: flex;
+  background: #1c1d22;
+  color: #f4f5f7;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SIDEBAR */
+.mapel-sidebar {
+  width: 166px;
+  min-width: 166px;
+  min-height: 100vh;
+  background: #20242b;
+  border-right: 1px solid #343943;
+  padding: 18px 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mapel-brand {
+  padding: 0 9px 25px;
+}
+
+.mapel-brand h2 {
+  margin: 0 0 4px;
+  color: #8da7ff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.mapel-brand span {
+  color: #b9bec8;
+  font-size: 8px;
+}
+
+.mapel-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mapel-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 29px;
+  padding: 7px 9px;
+  color: #d0d4dc;
+  font-size: 9px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+
+.mapel-nav-item span {
+  width: 12px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.mapel-nav-item:hover {
+  background: #303743;
+}
+
+.mapel-nav-item.active {
+  background: #6682f6;
+  color: white;
+  font-weight: 600;
+}
+
+.mapel-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #3a3e46;
+}
+
+.mapel-logout {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: #ff6565;
+  padding: 9px;
+  text-align: left;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.mapel-logout span {
+  margin-right: 8px;
+}
+
+/* MAIN */
+.mapel-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.mapel-header {
+  min-height: 61px;
+  padding: 0 20px;
+  background: #202126;
+  border-bottom: 1px solid #34363d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.mapel-header-title {
+  color: #54d9b2;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.mapel-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mapel-search {
+  height: 30px;
+  width: 165px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border-radius: 20px;
+  background: #263346;
+  color: #a9c9ff;
+}
+
+.mapel-search span {
+  font-size: 16px;
+}
+
+.mapel-search input {
+  width: 100%;
+  min-width: 0;
+  color: white;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  font-size: 8px;
+}
+
+.mapel-search input::placeholder {
+  color: #aab4c4;
+}
+
+.mapel-icon-button {
+  border: 0;
+  background: transparent;
+  color: #c8d0dc;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.mapel-profile {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #173c32;
+  border: 1px solid #28614f;
+  border-radius: 20px;
+  padding: 5px 9px;
+  color: #b7f5dd;
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.mapel-avatar {
+  width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+  background: #789a8c;
+  color: white;
+  border-radius: 50%;
+  font-size: 9px;
+  font-weight: bold;
+}
+
+/* CONTENT */
+.mapel-content {
+  padding: 20px;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.mapel-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 16px;
+}
+
+.mapel-year {
+  color: #67d5b5;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.mapel-section-heading h1 {
+  margin: 5px 0 0;
+  font-size: 17px;
+  color: #f5f5f6;
+}
+
+.mapel-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.mapel-filter-wrap {
+  position: relative;
+}
+
+.mapel-filter-button,
+.mapel-add-button {
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mapel-filter-button {
+  border: 1px solid #444a54;
+  background: #242830;
+  color: #e4e7ec;
+}
+
+.mapel-add-button {
+  border: 0;
+  background: #008d68;
+  color: white;
+}
+
+.mapel-add-button:hover {
+  background: #00a47b;
+}
+
+.mapel-filter-menu {
+  position: absolute;
+  z-index: 5;
+  top: 35px;
+  right: 0;
+  width: 120px;
+  padding: 5px;
+  background: #292d35;
+  border: 1px solid #444b56;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px #0006;
+}
+
+.mapel-filter-menu button {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 8px;
+  border-radius: 4px;
+  color: #e5e7eb;
+  background: transparent;
+  text-align: left;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.mapel-filter-menu button:hover,
+.mapel-filter-menu button.selected {
+  background: #3b4d71;
+}
+
+/* MAPEL CARDS */
+.mapel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.mapel-card {
+  position: relative;
+  min-height: 140px;
+  overflow: hidden;
+  padding: 12px 10px 9px;
+  border: 1px solid #50535a;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mapel-card.green {
+  background: #006b4e;
+}
+
+.mapel-card.blue {
+  background: #244cae;
+}
+
+.mapel-card.red {
+  background: #963b37;
+}
+
+.mapel-card.emerald {
+  background: #00845f;
+}
+
+.mapel-card-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  pointer-events: none;
+  background-image: radial-gradient(#ffffff 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+.mapel-card.blue .mapel-card-pattern {
+  background-image:
+    linear-gradient(45deg, #ffffff20 25%, transparent 25%),
+    linear-gradient(-45deg, #ffffff20 25%, transparent 25%);
+  background-size: 18px 18px;
+}
+
+.mapel-card.red .mapel-card-pattern {
+  background-image: repeating-linear-gradient(
+    135deg,
+    #fff 0,
+    #fff 1px,
+    transparent 1px,
+    transparent 8px
+  );
+}
+
+.mapel-card > *:not(.mapel-card-pattern) {
+  position: relative;
+  z-index: 1;
+}
+
+.mapel-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mapel-category {
+  padding: 3px 5px;
+  border-radius: 2px;
+  background: #ffffff29;
+  color: #fff;
+  font-size: 6px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.mapel-card-symbol {
+  color: #ffffffb5;
+  font-size: 17px;
+}
+
+.mapel-card h2 {
+  margin: 8px 0 4px;
+  font-size: 12px;
+  color: white;
+}
+
+.mapel-code {
+  font-size: 7px;
+  color: #ffffffc9;
+}
+
+.mapel-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  color: #f0f3f7;
+  font-size: 7px;
+}
+
+.mapel-card-info > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mapel-student-count {
+  flex-shrink: 0;
+  padding: 3px 5px;
+  background: #17203355;
+  border-radius: 10px;
+  font-size: 6px;
+}
+
+.mapel-progress-area {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.mapel-progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  color: #e8edf0;
+  font-size: 7px;
+}
+
+.mapel-progress-label strong {
+  color: white;
+}
+
+.mapel-progress-track {
+  height: 4px;
+  background: #10182070;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.mapel-progress-fill {
+  height: 100%;
+  background: #17d49a;
+  border-radius: 10px;
+}
+
+.mapel-card.blue .mapel-progress-fill {
+  background: #71a5ff;
+}
+
+.mapel-card.red .mapel-progress-fill {
+  background: #ff7770;
+}
+
+.mapel-card-link {
+  height: 22px;
+  margin-top: 8px;
+  border-radius: 4px;
+  background: #222a3a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  color: white;
+  text-decoration: none;
+  font-size: 7px;
+  font-weight: 600;
+}
+
+.mapel-card-link:hover {
+  background: #34435c;
+}
+
+/* NEW CARD */
+.mapel-new-card {
+  min-height: 140px;
+  padding: 18px 12px;
+  border: 1px dashed #777b84;
+  border-radius: 7px;
+  color: #d5d9e0;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.mapel-new-card:hover {
+  background: #292c34;
+  border-color: #52d7b2;
+}
+
+.mapel-new-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: #24394a;
+  color: #6ed8bc;
+  font-size: 22px;
+}
+
+.mapel-new-card h3 {
+  margin: 0 0 5px;
+  color: #d9e4ed;
+  font-size: 11px;
+}
+
+.mapel-new-card p {
+  max-width: 150px;
+  margin: 0;
+  color: #aeb6c3;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+/* STATISTICS */
+.mapel-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.mapel-stat-card {
+  min-height: 55px;
+  padding: 9px;
+  background: #111317;
+  border: 1px solid #30333a;
+  border-radius: 6px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 5px;
+}
+
+.mapel-stat-card > span {
+  grid-column: 1 / -1;
+  color: #c4c9d1;
+  font-size: 7px;
+}
+
+.mapel-stat-card strong {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.mapel-stat-card small {
+  color: #b7bdc7;
+  font-size: 7px;
+}
+
+.green-text {
+  color: #4cd4a0;
+}
+
+.blue-text {
+  color: #80a9ff;
+}
+
+.orange-text {
+  color: #ffb45f;
+}
+
+.red-text {
+  color: #ff746b;
+}
+
+/* STATUS */
+.mapel-message,
+.mapel-empty {
+  padding: 35px 15px;
+  color: #c4cbd5;
+  text-align: center;
+  font-size: 12px;
+}
+
+.mapel-error {
+  padding: 18px;
+  background: #462827;
+  border: 1px solid #884a48;
+  border-radius: 7px;
+  color: #ffd5d2;
+  font-size: 12px;
+}
+
+.mapel-error button {
+  padding: 7px 12px;
+  background: #a63c36;
+  border: 0;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (min-width: 1200px) {
+  .mapel-content {
+    padding: 25px 30px;
+  }
+
+  .mapel-card,
+  .mapel-new-card {
+    min-height: 170px;
+  }
+}
+
+@media (max-width: 850px) {
+  .mapel-sidebar {
+    width: 145px;
+    min-width: 145px;
+  }
+
+  .mapel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mapel-header {
+    padding: 0 12px;
+  }
+
+  .mapel-search {
+    width: 135px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mapel-sidebar {
+    width: 58px;
+    min-width: 58px;
+    padding: 15px 5px;
+  }
+
+  .mapel-brand {
+    padding: 0 0 20px;
+    text-align: center;
+  }
+
+  .mapel-brand h2 {
+    font-size: 8px;
+  }
+
+  .mapel-brand span,
+  .mapel-nav-item:not(.active),
+  .mapel-nav-item.active {
+    font-size: 0;
+  }
+
+  .mapel-nav-item {
+    justify-content: center;
+    padding: 9px 4px;
+  }
+
+  .mapel-nav-item span {
+    font-size: 14px;
+  }
+
+  .mapel-logout {
+    text-align: center;
+    font-size: 0;
+  }
+
+  .mapel-logout span {
+    font-size: 15px;
+    margin: 0;
+  }
+
+  .mapel-header {
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+
+  .mapel-header-actions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .mapel-search {
+    flex: 1;
+  }
+
+  .mapel-content {
+    padding: 14px 10px;
+  }
+
+  .mapel-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mapel-heading-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .mapel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mapel-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

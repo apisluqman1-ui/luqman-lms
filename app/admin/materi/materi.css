@@ -1,0 +1,640 @@
+
+.materi-page {
+  color: #f4f6fa;
+  min-height: 100vh;
+  padding: 28px;
+  background: #1c1c22;
+  font-family: Arial, sans-serif;
+}
+
+.materi-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.materi-heading h1 {
+  font-size: 24px;
+  margin: 0 0 5px;
+  font-weight: 700;
+}
+
+.materi-heading p {
+  color: #8d929d;
+  font-size: 12px;
+  margin: 0;
+}
+
+.materi-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.materi-search {
+  height: 38px;
+  width: 220px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid #41434b;
+  border-radius: 6px;
+  background: #131419;
+  color: #8e96a4;
+}
+
+.materi-search input {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: white;
+  font-size: 11px;
+}
+
+.materi-upload-btn {
+  border: 0;
+  border-radius: 6px;
+  padding: 11px 15px;
+  background: #007c5b;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.materi-upload-btn:hover {
+  background: #009b70;
+}
+
+.materi-upload-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.materi-message {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #246d55;
+  background: #12382d;
+  color: #a8f0d1;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.materi-message button {
+  background: transparent;
+  border: 0;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.materi-overview {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 0.8fr;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.materi-panel {
+  position: relative;
+  min-height: 150px;
+  padding: 19px;
+  border: 1px solid #41434b;
+  border-radius: 9px;
+  background: #111216;
+}
+
+.panel-eyebrow {
+  display: block;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #aeb5c1;
+  margin-bottom: 13px;
+}
+
+.storage-value {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.storage-value strong {
+  font-size: 20px;
+}
+
+.storage-value span {
+  font-size: 10px;
+  color: #858b98;
+}
+
+.storage-progress {
+  height: 5px;
+  margin-top: 25px;
+  background: #303642;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.storage-progress span {
+  display: block;
+  height: 100%;
+  background: #009d70;
+  border-radius: 10px;
+}
+
+.storage-panel small {
+  display: block;
+  margin-top: 13px;
+  font-size: 9px;
+  color: #a3a9b4;
+}
+
+.storage-cloud {
+  position: absolute;
+  right: 20px;
+  top: 43px;
+  color: #00c99b;
+  font-size: 17px;
+}
+
+.distribution-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.distribution-bars {
+  display: flex;
+  align-items: end;
+  justify-content: space-around;
+  flex: 1;
+  gap: 16px;
+  min-height: 85px;
+}
+
+.distribution-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  height: 100%;
+  justify-content: end;
+}
+
+.distribution-track {
+  height: 55px;
+  width: 24px;
+  background: #242832;
+  border-radius: 4px;
+  display: flex;
+  align-items: end;
+  overflow: hidden;
+}
+
+.distribution-track span {
+  width: 100%;
+  background: #078b6b;
+  border-radius: 4px;
+}
+
+.distribution-item strong {
+  font-size: 10px;
+}
+
+.distribution-item small {
+  font-size: 9px;
+  color: #b7bdc8;
+}
+
+.flags-panel {
+  background: #211c20;
+  border-color: #44343a;
+}
+
+.flags-panel .panel-eyebrow {
+  color: #ff7777;
+}
+
+.flag-count {
+  display: block;
+  font-size: 20px;
+  color: #ff6969;
+  margin-bottom: 10px;
+}
+
+.flags-panel p {
+  font-size: 10px;
+  color: #b8aeb2;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.review-flags {
+  color: #ff7373;
+  font-size: 10px;
+  text-decoration: underline;
+}
+
+.materi-toolbar {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 14px;
+}
+
+.materi-toolbar select {
+  background: #111216;
+  color: #e7eaf0;
+  border: 1px solid #41434b;
+  border-radius: 5px;
+  padding: 9px 12px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.materi-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.materi-table-panel,
+.audit-panel {
+  border: 1px solid #41434b;
+  border-radius: 9px;
+  background: #111216;
+  overflow: hidden;
+}
+
+.materi-table-panel {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.materi-table-scroll {
+  overflow-x: auto;
+}
+
+.materi-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.materi-table thead {
+  background: #20242d;
+}
+
+.materi-table th {
+  padding: 13px 10px;
+  color: #aab3c1;
+  font-size: 9px;
+  letter-spacing: 0.3px;
+  border-bottom: 1px solid #3b3e47;
+}
+
+.materi-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #292c33;
+  font-size: 10px;
+  color: #d6dae2;
+}
+
+.materi-table tbody tr:hover {
+  background: #1a1d24;
+}
+
+.check-column {
+  width: 30px;
+  text-align: center;
+  color: #747b88 !important;
+}
+
+.materi-file-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 190px;
+}
+
+.file-type-icon {
+  width: 27px;
+  height: 29px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  flex-shrink: 0;
+  background: #282d3d;
+  color: #699cff;
+}
+
+.file-type-icon.pdf {
+  color: #ff6464;
+  background: #42272b;
+}
+
+.file-type-icon.video {
+  color: #70a3ff;
+  background: #24334d;
+}
+
+.file-type-icon.interaktif {
+  color: #23d99c;
+  background: #173a31;
+}
+
+.materi-file-cell div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.materi-file-cell strong {
+  font-size: 10px;
+  color: #f0f2f6;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.materi-file-cell small {
+  font-size: 8px;
+  color: #89909c;
+}
+
+.materi-category {
+  display: inline-block;
+  padding: 4px 7px;
+  border-radius: 10px;
+  background: #293342;
+  color: #a8c5ff;
+  font-size: 9px;
+}
+
+.materi-empty {
+  text-align: center;
+  padding: 35px !important;
+  color: #8f96a3 !important;
+}
+
+.materi-table-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px;
+  background: #20242d;
+  color: #b2bac7;
+  font-size: 10px;
+}
+
+.audit-panel {
+  padding: 17px;
+}
+
+.audit-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.audit-heading h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.audit-heading span {
+  color: #00c99b;
+  font-size: 9px;
+}
+
+.audit-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.audit-item:not(:last-of-type)::after {
+  content: "";
+  position: absolute;
+  top: 23px;
+  bottom: -15px;
+  left: 9px;
+  width: 1px;
+  background: #4a4e58;
+}
+
+.audit-dot {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #233d39;
+  color: #4ce0b3;
+  font-size: 10px;
+  z-index: 1;
+}
+
+.audit-item strong {
+  display: block;
+  font-size: 10px;
+  margin-bottom: 4px;
+}
+
+.audit-item p {
+  color: #a8c5ff;
+  font-size: 9px;
+  margin: 0 0 4px;
+  overflow-wrap: anywhere;
+}
+
+.audit-item small {
+  font-size: 8px;
+  color: #838b98;
+}
+
+.audit-empty {
+  color: #9299a5;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.security-context {
+  padding: 13px;
+  margin-top: 22px;
+  border: 1px solid #285c4e;
+  background: #142a27;
+  border-radius: 6px;
+}
+
+.security-context strong {
+  color: #50d5ad;
+  font-size: 10px;
+}
+
+.security-context p {
+  color: #a7c5bc;
+  font-size: 9px;
+  line-height: 1.5;
+  margin: 8px 0 0;
+}
+
+.materi-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.materi-modal {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  border: 1px solid #414650;
+  border-radius: 12px;
+  background: #20232b;
+  color: #f4f6fa;
+}
+
+.materi-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.materi-modal-heading h2 {
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.materi-modal-heading p {
+  color: #9299a5;
+  font-size: 11px;
+  margin: 0;
+}
+
+.modal-close {
+  background: transparent;
+  border: 0;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.materi-modal label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 15px;
+  color: #c7cdd7;
+  font-size: 11px;
+}
+
+.materi-modal input,
+.materi-modal select {
+  width: 100%;
+  height: 39px;
+  padding: 0 11px;
+  background: #13151a;
+  border: 1px solid #414650;
+  border-radius: 5px;
+  color: white;
+  outline: none;
+  font-size: 11px;
+}
+
+.materi-modal input:focus,
+.materi-modal select:focus {
+  border-color: #00a77b;
+}
+
+.modal-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.materi-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.modal-cancel {
+  padding: 10px 16px;
+  border: 1px solid #555b66;
+  border-radius: 5px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .materi-overview {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .flags-panel {
+    grid-column: span 2;
+  }
+
+  .materi-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .materi-page {
+    padding: 17px;
+  }
+
+  .materi-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .materi-heading-actions {
+    width: 100%;
+  }
+
+  .materi-search {
+    flex: 1;
+    width: auto;
+  }
+
+  .materi-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .flags-panel {
+    grid-column: auto;
+  }
+
+  .modal-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

@@ -1,0 +1,792 @@
+
+.siswa-app {
+  min-height: 100vh;
+  display: flex;
+  background: #1e1e23;
+  color: #edf1f6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SIDEBAR */
+.siswa-sidebar {
+  width: 165px;
+  min-width: 165px;
+  min-height: 100vh;
+  padding: 13px 8px;
+  background: #20252d;
+  border-right: 1px solid #414650;
+  display: flex;
+  flex-direction: column;
+}
+
+.siswa-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 7px 25px;
+}
+
+.siswa-brand-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  background: #566fe0;
+  color: white;
+  font-size: 11px;
+}
+
+.siswa-brand strong,
+.siswa-brand small {
+  display: block;
+}
+
+.siswa-brand strong {
+  color: #8ba6ff;
+  font-size: 9px;
+}
+
+.siswa-brand small {
+  margin-top: 3px;
+  color: #b9c0cb;
+  font-size: 7px;
+}
+
+.siswa-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.siswa-navigation a,
+.siswa-sidebar-bottom a,
+.siswa-sidebar-bottom button {
+  min-height: 29px;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: transparent;
+  color: #d2d7df;
+  text-decoration: none;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.siswa-navigation a:hover,
+.siswa-sidebar-bottom a:hover {
+  background: #303945;
+}
+
+.siswa-navigation a.active {
+  background: #6c83f5;
+  color: white;
+  font-weight: 700;
+}
+
+.siswa-navigation a span,
+.siswa-sidebar-bottom span {
+  width: 12px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.siswa-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid #414650;
+}
+
+.siswa-sidebar-bottom button {
+  width: 100%;
+  color: #ff6969;
+  text-align: left;
+}
+
+/* MAIN */
+.siswa-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.siswa-header {
+  height: 49px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #202126;
+  border-bottom: 1px solid #3b3d44;
+}
+
+.siswa-header > strong {
+  min-width: 120px;
+  color: #65dcb7;
+  font-size: 10px;
+}
+
+.siswa-header-search {
+  width: min(310px, 45%);
+  height: 27px;
+  padding: 0 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #273143;
+  color: #8eb4ff;
+}
+
+.siswa-header-search span {
+  font-size: 15px;
+}
+
+.siswa-header-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 8px;
+}
+
+.siswa-header-search input::placeholder {
+  color: #aeb9c8;
+}
+
+.siswa-header-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #d1d8e3;
+  font-size: 12px;
+}
+
+.siswa-profile {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.siswa-profile span {
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #405c67;
+  color: white;
+  font-size: 10px;
+}
+
+.siswa-profile small {
+  font-size: 8px;
+}
+
+/* CONTENT */
+.siswa-content {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 24px 22px 35px;
+}
+
+.siswa-heading {
+  margin-bottom: 21px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.siswa-heading h1 {
+  margin: 0 0 5px;
+  color: #f4f6fa;
+  font-size: 17px;
+}
+
+.siswa-heading p {
+  margin: 0;
+  color: #b9c1cd;
+  font-size: 8px;
+}
+
+.siswa-export-button {
+  min-height: 29px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 5px;
+  background: #008e68;
+  color: white;
+  font-size: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.siswa-export-button:hover {
+  background: #00a778;
+}
+
+.siswa-export-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* STATISTICS */
+.siswa-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.siswa-stat-card {
+  min-height: 87px;
+  padding: 11px;
+  border: 1px solid #41444b;
+  border-radius: 6px;
+  background: #111315;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.siswa-stat-icon {
+  width: 21px;
+  height: 21px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+}
+
+.siswa-stat-icon.blue {
+  background: #26354d;
+  color: #8baaff;
+}
+
+.siswa-stat-icon.green {
+  background: #1b3c30;
+  color: #5cdda8;
+}
+
+.siswa-stat-icon.red {
+  background: #49272d;
+  color: #ff8b8b;
+}
+
+.siswa-stat-icon.purple {
+  background: #34304e;
+  color: #b1a2ff;
+}
+
+.siswa-stat-card small {
+  color: #c4ccd6;
+  font-size: 8px;
+}
+
+.siswa-stat-card strong {
+  color: white;
+  font-size: 17px;
+}
+
+.siswa-stat-card > span {
+  color: #9ca9b8;
+  font-size: 7px;
+}
+
+/* TABLE PANEL */
+.siswa-table-panel {
+  overflow: hidden;
+  border: 1px solid #41464f;
+  border-radius: 7px;
+  background: #20252d;
+}
+
+.siswa-table-heading {
+  min-height: 48px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.siswa-table-heading h2 {
+  margin: 0 0 4px;
+  color: #f0f3f8;
+  font-size: 11px;
+}
+
+.siswa-table-heading p {
+  margin: 0;
+  color: #aeb8c5;
+  font-size: 7px;
+}
+
+.siswa-refresh-button {
+  min-height: 26px;
+  padding: 0 9px;
+  border: 1px solid #4d5964;
+  border-radius: 4px;
+  background: transparent;
+  color: #dce4ed;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.siswa-refresh-button:hover {
+  border-color: #55d6ac;
+  color: #55d6ac;
+}
+
+.siswa-refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* FILTERS */
+.siswa-filter-row {
+  min-height: 42px;
+  padding: 7px 11px;
+  border-top: 1px solid #383e46;
+  border-bottom: 1px solid #383e46;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.siswa-filter-search {
+  width: 230px;
+  height: 26px;
+  padding: 0 8px;
+  border: 1px solid #4b5662;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #171b20;
+  color: #8baaff;
+}
+
+.siswa-filter-search span {
+  font-size: 13px;
+}
+
+.siswa-filter-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 8px;
+}
+
+.siswa-filter-search input::placeholder {
+  color: #8f9baa;
+}
+
+.siswa-filter-row select {
+  min-height: 26px;
+  max-width: 145px;
+  padding: 0 8px;
+  border: 1px solid #4b5662;
+  border-radius: 4px;
+  outline: none;
+  background: #171b20;
+  color: #e1e7ef;
+  font-size: 8px;
+}
+
+.siswa-reset-button {
+  min-height: 26px;
+  padding: 0 9px;
+  border: 1px solid #4b5662;
+  border-radius: 4px;
+  background: transparent;
+  color: #d5dce5;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.siswa-reset-button:hover {
+  border-color: #58d4ae;
+  color: #58d4ae;
+}
+
+/* ERROR */
+.siswa-error {
+  margin: 12px;
+  padding: 12px;
+  border: 1px solid #91474b;
+  border-radius: 5px;
+  background: #392326;
+  color: #ffb1b1;
+  font-size: 9px;
+}
+
+.siswa-error p {
+  margin: 5px 0 10px;
+}
+
+.siswa-error button {
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 4px;
+  background: #9b454b;
+  color: white;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+/* TABLE */
+.siswa-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.siswa-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  background: #111315;
+}
+
+.siswa-table thead {
+  background: #252b34;
+}
+
+.siswa-table th {
+  height: 31px;
+  padding: 8px 10px;
+  color: #a9c0d1;
+  text-align: left;
+  font-size: 7px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.siswa-table td {
+  height: 43px;
+  padding: 7px 10px;
+  border-top: 1px solid #30343a;
+  color: #dfe5ed;
+  font-size: 8px;
+}
+
+.siswa-table tbody tr:hover {
+  background: #1d2429;
+}
+
+.siswa-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.siswa-name-cell > span {
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #303b75;
+  color: #dce4ff;
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.siswa-name-cell strong {
+  color: #f0f3f8;
+  font-size: 8px;
+}
+
+.siswa-status {
+  padding: 3px 7px;
+  border-radius: 3px;
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.siswa-status.aktif {
+  background: #123c2d;
+  color: #58dca9;
+}
+
+.siswa-status.nonaktif {
+  background: #482326;
+  color: #ff8585;
+}
+
+.siswa-table-message {
+  height: 90px !important;
+  color: #aeb8c5 !important;
+  text-align: center;
+}
+
+/* PAGINATION */
+.siswa-pagination {
+  min-height: 43px;
+  padding: 8px 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #20252d;
+}
+
+.siswa-pagination > small {
+  color: #aab5c2;
+  font-size: 7px;
+}
+
+.siswa-pagination > div {
+  display: flex;
+  gap: 4px;
+}
+
+.siswa-pagination button {
+  min-width: 23px;
+  min-height: 23px;
+  padding: 0 6px;
+  border: 1px solid #414a55;
+  border-radius: 4px;
+  background: #171b20;
+  color: #dce3eb;
+  font-size: 7px;
+  cursor: pointer;
+}
+
+.siswa-pagination button.current {
+  border-color: #009d75;
+  background: #008e68;
+  color: white;
+}
+
+.siswa-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (min-width: 1200px) {
+  .siswa-content {
+    padding: 28px 25px 40px;
+  }
+}
+
+@media (max-width: 850px) {
+  .siswa-sidebar {
+    width: 145px;
+    min-width: 145px;
+  }
+
+  .siswa-content {
+    padding: 18px 12px;
+  }
+
+  .siswa-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .siswa-filter-row {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .siswa-sidebar {
+    width: 58px;
+    min-width: 58px;
+    padding: 12px 5px;
+  }
+
+  .siswa-brand {
+    justify-content: center;
+    padding: 0 0 20px;
+  }
+
+  .siswa-brand > div:last-child {
+    display: none;
+  }
+
+  .siswa-navigation a,
+  .siswa-sidebar-bottom a,
+  .siswa-sidebar-bottom button {
+    justify-content: center;
+    padding: 9px 3px;
+    font-size: 0;
+  }
+
+  .siswa-header {
+    height: auto;
+    min-height: 49px;
+    padding: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .siswa-header > strong {
+    min-width: 0;
+  }
+
+  .siswa-header-search {
+    order: 3;
+    width: 100%;
+  }
+
+  .siswa-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .siswa-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .siswa-filter-search {
+    width: 100%;
+  }
+
+  .siswa-filter-row select {
+    flex: 1;
+    max-width: none;
+  }
+
+  .siswa-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+
+/* =====================================
+   DATA SISWA - MENGGUNAKAN SIDEBAR ADMIN UTAMA
+===================================== */
+
+.siswa-app {
+  min-height: calc(100vh - 0px);
+  display: block;
+  width: 100%;
+  background: #1e1e23;
+  color: #edf1f6;
+}
+
+.siswa-main {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+/* HEADER HALAMAN */
+.siswa-page-header {
+  min-height: 100px;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #3b3d44;
+  background: #11151b;
+}
+
+.siswa-page-header > div:first-child small {
+  color: #9ba8b8;
+  font-size: 12px;
+}
+
+.siswa-page-header h1 {
+  margin: 8px 0 0;
+  color: #f4f6fa;
+  font-size: 23px;
+}
+
+.siswa-admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.siswa-admin-profile > span {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #087b60;
+  color: white;
+  font-size: 13px;
+}
+
+.siswa-admin-profile strong,
+.siswa-admin-profile small {
+  display: block;
+}
+
+.siswa-admin-profile strong {
+  color: white;
+  font-size: 13px;
+}
+
+.siswa-admin-profile small {
+  margin-top: 4px;
+  color: #aab5c2;
+  font-size: 11px;
+}
+
+/* KONTEN */
+.siswa-content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 28px 30px;
+}
+
+/* JUDUL KONTEN */
+.siswa-heading h2 {
+  margin: 0 0 8px;
+  color: #f4f6fa;
+  font-size: 22px;
+}
+
+.siswa-heading p {
+  color: #b9c1cd;
+  font-size: 12px;
+}
+
+/* SIDEBAR DAN HEADER INTERNAL TIDAK DIPAKAI */
+.siswa-sidebar,
+.siswa-header {
+  display: none !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 750px) {
+  .siswa-page-header {
+    padding: 18px;
+  }
+
+  .siswa-page-header h1 {
+    font-size: 19px;
+  }
+
+  .siswa-content {
+    padding: 20px 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .siswa-page-header {
+    align-items: flex-start;
+  }
+
+  .siswa-admin-profile strong,
+  .siswa-admin-profile small {
+    font-size: 10px;
+  }
+}

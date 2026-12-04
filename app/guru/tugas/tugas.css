@@ -1,0 +1,1023 @@
+
+.tugas-app {
+  min-height: 100vh;
+  display: flex;
+  background: #1e1e23;
+  color: #edf0f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SIDEBAR */
+.tugas-sidebar {
+  width: 168px;
+  min-width: 168px;
+  min-height: 100vh;
+  padding: 13px 8px;
+  background: #20252d;
+  border-right: 1px solid #414650;
+  display: flex;
+  flex-direction: column;
+}
+
+.tugas-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 7px 25px;
+}
+
+.tugas-brand-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  background: #566fe0;
+  color: white;
+  font-size: 11px;
+}
+
+.tugas-brand div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tugas-brand strong {
+  color: #8ba6ff;
+  font-size: 9px;
+}
+
+.tugas-brand small {
+  color: #b9c0cb;
+  font-size: 7px;
+}
+
+.tugas-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tugas-nav-link {
+  min-height: 27px;
+  padding: 6px 8px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d2d7df;
+  text-decoration: none;
+  font-size: 8px;
+  transition: background 0.2s;
+}
+
+.tugas-nav-link span {
+  width: 12px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.tugas-nav-link:hover {
+  background: #303945;
+}
+
+.tugas-nav-link.active {
+  background: #6c83f5;
+  color: white;
+  font-weight: 700;
+}
+
+.tugas-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid #414650;
+}
+
+.tugas-logout {
+  width: 100%;
+  padding: 9px 8px;
+  border: 0;
+  background: transparent;
+  color: #ff6969;
+  text-align: left;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.tugas-logout span {
+  margin-right: 8px;
+}
+
+/* HEADER */
+.tugas-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.tugas-header {
+  height: 49px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #202126;
+  border-bottom: 1px solid #3b3d44;
+}
+
+.tugas-header-brand {
+  min-width: 130px;
+  color: #65dcb7;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.tugas-search {
+  width: min(310px, 45%);
+  height: 27px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border-radius: 20px;
+  background: #273143;
+  color: #8eb4ff;
+}
+
+.tugas-search span {
+  font-size: 15px;
+}
+
+.tugas-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 8px;
+}
+
+.tugas-search input::placeholder {
+  color: #aeb9c8;
+}
+
+.tugas-header-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.tugas-header-right > button {
+  border: 0;
+  background: transparent;
+  color: #d1d8e3;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tugas-profile {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #e6ebf3;
+  font-size: 8px;
+}
+
+.tugas-profile span {
+  width: 23px;
+  height: 23px;
+  border: 1px solid #8294a6;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #405c67;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* CONTENT */
+.tugas-content {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 23px 22px 35px;
+}
+
+.tugas-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.tugas-title-row h1 {
+  margin: 0 0 5px;
+  color: #f4f6fa;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.tugas-title-row p {
+  margin: 0;
+  color: #b9c1cd;
+  font-size: 8px;
+}
+
+.tugas-create-button {
+  min-height: 30px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 5px;
+  background: #008c63;
+  color: white;
+  font-size: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tugas-create-button:hover {
+  background: #00a778;
+}
+
+/* STATISTICS */
+.tugas-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.tugas-stat-card {
+  min-height: 60px;
+  padding: 9px 11px;
+  background: #111315;
+  border: 1px solid #41444b;
+  border-radius: 6px;
+}
+
+.tugas-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.stat-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  background: #252b34;
+  font-size: 11px;
+}
+
+.stat-icon.green {
+  color: #55d5a5;
+}
+
+.stat-icon.blue {
+  color: #8daaff;
+}
+
+.stat-icon.red {
+  color: #ff7777;
+}
+
+.stat-icon.purple {
+  color: #a7a0ff;
+}
+
+.tugas-stat-top small {
+  color: #d2d7df;
+  font-size: 7px;
+}
+
+.tugas-stat-top .green-text {
+  color: #62d9a9;
+}
+
+.tugas-stat-top .red-text {
+  color: #ff7474;
+}
+
+.tugas-stat-card p {
+  margin: 0 0 2px;
+  color: #c4cbd5;
+  font-size: 8px;
+}
+
+.tugas-stat-card > strong {
+  color: white;
+  font-size: 15px;
+}
+
+/* FILTER */
+.tugas-filter-row {
+  min-height: 35px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 9px;
+}
+
+.tugas-filter-row select {
+  max-width: 160px;
+  min-height: 25px;
+  padding: 0 9px;
+  border: 1px solid #46505a;
+  border-radius: 15px;
+  outline: none;
+  background: #171a1e;
+  color: #dfe5ed;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.tugas-view-switch {
+  margin-left: auto;
+  display: flex;
+  border: 1px solid #53606b;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tugas-view-switch button {
+  width: 26px;
+  height: 24px;
+  border: 0;
+  border-right: 1px solid #53606b;
+  background: #20252c;
+  color: #dce3ec;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.tugas-view-switch button:last-child {
+  border-right: 0;
+}
+
+.tugas-view-switch button.selected {
+  background: #314b56;
+  color: #6be0bd;
+}
+
+/* TASK CARDS */
+.tugas-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.tugas-card {
+  min-width: 0;
+  min-height: 165px;
+  padding: 11px;
+  background: #111315;
+  border: 1px solid #41444b;
+  border-radius: 7px;
+  position: relative;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.tugas-card:hover {
+  border-color: #647d8b;
+  transform: translateY(-2px);
+}
+
+.tugas-card-symbol {
+  width: 22px;
+  height: 22px;
+  margin-bottom: 7px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  background: #1e3732;
+  color: #5cdbb0;
+  font-size: 12px;
+}
+
+.tugas-card-symbol.symbol-1 {
+  background: #292b47;
+  color: #91a4ff;
+}
+
+.tugas-card-symbol.symbol-2 {
+  background: #412b31;
+  color: #ff8989;
+}
+
+.tugas-card-symbol.symbol-3 {
+  background: #303a37;
+  color: #b7d4ca;
+}
+
+.tugas-card-status {
+  position: absolute;
+  top: 13px;
+  right: 11px;
+  color: #68dcae;
+  font-size: 7px;
+}
+
+.tugas-card h2 {
+  margin: 0 0 4px;
+  color: #f0f3f7;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.tugas-card-subtitle {
+  margin: 0 0 11px;
+  color: #8e9aa9;
+  font-size: 7px;
+}
+
+.tugas-card-description {
+  height: 28px;
+  overflow: hidden;
+  margin: 0 0 12px;
+  color: #c0c7d1;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.tugas-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  margin-bottom: 5px;
+  color: #b6c0cb;
+  font-size: 7px;
+}
+
+.tugas-progress-heading strong {
+  color: #e4e9f0;
+  font-size: 7px;
+  white-space: nowrap;
+}
+
+.tugas-progress-track {
+  height: 4px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #333a43;
+}
+
+.tugas-progress-fill {
+  height: 100%;
+  border-radius: 5px;
+  background: #00a77b;
+}
+
+.tugas-card-footer {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  color: #9eabb9;
+  font-size: 7px;
+}
+
+.tugas-card-footer .deadline-red {
+  color: #ff7777;
+}
+
+.tugas-card-actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tugas-card-actions button {
+  padding: 3px 8px;
+  border: 1px solid #633d42;
+  border-radius: 4px;
+  background: transparent;
+  color: #ff9696;
+  font-size: 7px;
+  cursor: pointer;
+}
+
+.tugas-card-actions button:hover {
+  background: #492b31;
+}
+
+/* NEW TASK CARD */
+.tugas-new-card {
+  min-height: 165px;
+  padding: 20px;
+  border: 1px dashed #515761;
+  border-radius: 7px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tugas-new-card:hover {
+  border-color: #58cfa9;
+  background: #202b2a;
+}
+
+.tugas-new-card > span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #263747;
+  color: #75d8bc;
+  font-size: 18px;
+}
+
+.tugas-new-card strong {
+  color: #e7ebf1;
+  font-size: 10px;
+}
+
+.tugas-new-card small {
+  max-width: 140px;
+  color: #aeb8c6;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.tugas-card-grid.list-view {
+  grid-template-columns: 1fr;
+}
+
+.tugas-card-grid.list-view .tugas-card {
+  min-height: 0;
+}
+
+.tugas-message,
+.tugas-empty {
+  padding: 28px;
+  margin-bottom: 20px;
+  border: 1px solid #41444b;
+  border-radius: 7px;
+  background: #111315;
+  color: #c2cad5;
+  text-align: center;
+  font-size: 10px;
+}
+
+.tugas-error {
+  color: #ff9999;
+}
+
+.tugas-error button {
+  display: block;
+  margin: 10px auto 0;
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #9e3f45;
+  color: white;
+  cursor: pointer;
+}
+
+/* BOTTOM PANELS */
+.tugas-bottom-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(180px, 0.9fr);
+  gap: 11px;
+}
+
+.tugas-activity-panel,
+.tugas-deadline-panel {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #42464e;
+  border-radius: 7px;
+  background: #111315;
+}
+
+.tugas-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tugas-panel-heading h2 {
+  margin: 0;
+  color: #f0f3f8;
+  font-size: 10px;
+}
+
+.tugas-panel-heading a {
+  color: #61d9b3;
+  text-decoration: none;
+  font-size: 7px;
+  white-space: nowrap;
+}
+
+.tugas-activity-item {
+  min-height: 53px;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #292e34;
+}
+
+.tugas-activity-item:last-child {
+  border-bottom: 0;
+}
+
+.tugas-avatar {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #34544d;
+  color: #d9fff0;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.tugas-activity-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.tugas-activity-info strong {
+  color: #f0f2f6;
+  font-size: 8px;
+}
+
+.tugas-activity-info p {
+  margin: 2px 0;
+  color: #d0d6df;
+  font-size: 7px;
+}
+
+.tugas-activity-info p b {
+  color: #f0f2f6;
+}
+
+.tugas-activity-info small {
+  color: #8d99a8;
+  font-size: 7px;
+}
+
+.tugas-file-label {
+  max-width: 90px;
+  overflow: hidden;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: #273441;
+  color: #b9d5ed;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 6px;
+}
+
+.tugas-activity-arrow {
+  color: #c2d4e5;
+  font-size: 17px;
+}
+
+.tugas-empty-small {
+  color: #aeb8c6;
+  font-size: 8px;
+}
+
+/* UPCOMING DEADLINES */
+.tugas-deadline-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.tugas-deadline-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.tugas-deadline-item {
+  display: flex;
+  gap: 9px;
+  position: relative;
+}
+
+.deadline-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  margin-top: 4px;
+  border-radius: 50%;
+  background: #4bd2a6;
+  box-shadow: 0 0 0 3px #214438;
+}
+
+.tugas-deadline-item > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tugas-deadline-item small {
+  color: #ff8585;
+  font-size: 7px;
+}
+
+.tugas-deadline-item strong {
+  color: #eef1f6;
+  font-size: 8px;
+}
+
+.tugas-deadline-item p {
+  margin: 0;
+  color: #aeb8c6;
+  font-size: 7px;
+}
+
+.tugas-deadline-item em {
+  color: #65d9b0;
+  font-size: 7px;
+  font-style: normal;
+}
+
+.tugas-calendar-button {
+  min-height: 28px;
+  margin-top: 16px;
+  border: 1px solid #414950;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  color: #dfe5ed;
+  text-decoration: none;
+  font-size: 8px;
+}
+
+.tugas-calendar-button:hover {
+  border-color: #62d7b1;
+  color: #62d7b1;
+}
+
+/* MODAL */
+.tugas-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000b;
+}
+
+.tugas-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 22px;
+  border: 1px solid #48515d;
+  border-radius: 10px;
+  background: #242a32;
+  box-shadow: 0 15px 50px #0009;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.tugas-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #414954;
+}
+
+.tugas-modal-heading h2 {
+  margin: 0 0 5px;
+  color: white;
+  font-size: 16px;
+}
+
+.tugas-modal-heading p {
+  margin: 0;
+  color: #aeb9c6;
+  font-size: 9px;
+}
+
+.tugas-modal-heading button {
+  border: 0;
+  background: transparent;
+  color: #dce2ea;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.tugas-modal label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #e2e7ef;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.tugas-modal input,
+.tugas-modal select,
+.tugas-modal textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #4a5562;
+  border-radius: 5px;
+  outline: none;
+  background: #181d23;
+  color: white;
+  font-family: inherit;
+  font-size: 10px;
+}
+
+.tugas-modal input,
+.tugas-modal select {
+  min-height: 35px;
+}
+
+.tugas-modal textarea {
+  resize: vertical;
+}
+
+.tugas-modal input:focus,
+.tugas-modal select:focus,
+.tugas-modal textarea:focus {
+  border-color: #36b991;
+}
+
+.tugas-modal input::placeholder,
+.tugas-modal textarea::placeholder {
+  color: #798594;
+}
+
+.tugas-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tugas-form-warning {
+  margin: 0;
+  color: #ffc477;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.tugas-modal-actions {
+  padding-top: 11px;
+  border-top: 1px solid #414954;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.tugas-modal-actions button {
+  min-height: 33px;
+  padding: 0 13px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tugas-modal-cancel {
+  border: 1px solid #59616d;
+  background: transparent;
+  color: #e3e8ef;
+}
+
+.tugas-modal-save {
+  border: 0;
+  background: #008e68;
+  color: white;
+}
+
+.tugas-modal-save:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (min-width: 1200px) {
+  .tugas-content {
+    padding: 28px 25px 40px;
+  }
+
+  .tugas-card {
+    min-height: 180px;
+  }
+}
+
+@media (max-width: 850px) {
+  .tugas-sidebar {
+    width: 145px;
+    min-width: 145px;
+  }
+
+  .tugas-content {
+    padding: 18px 12px;
+  }
+
+  .tugas-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tugas-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tugas-sidebar {
+    width: 58px;
+    min-width: 58px;
+    padding: 12px 5px;
+  }
+
+  .tugas-brand {
+    justify-content: center;
+    padding: 0 0 20px;
+  }
+
+  .tugas-brand div:last-child {
+    display: none;
+  }
+
+  .tugas-nav-link {
+    justify-content: center;
+    padding: 9px 3px;
+    font-size: 0;
+  }
+
+  .tugas-nav-link span {
+    font-size: 14px;
+  }
+
+  .tugas-logout {
+    text-align: center;
+    font-size: 0;
+  }
+
+  .tugas-logout span {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .tugas-header {
+    height: auto;
+    min-height: 49px;
+    padding: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tugas-header-brand {
+    min-width: 0;
+  }
+
+  .tugas-search {
+    order: 3;
+    width: 100%;
+  }
+
+  .tugas-title-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tugas-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tugas-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tugas-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .tugas-file-label {
+    display: none;
+  }
+}

@@ -1,0 +1,745 @@
+
+/* =========================================
+   DASHBOARD GURU - LUQMAN LMS
+   Semua style dibatasi di dalam .guru-page
+========================================= */
+
+.guru-page {
+  --guru-bg: #17181d;
+  --guru-sidebar: #202630;
+  --guru-panel: #121419;
+  --guru-border: #303540;
+  --guru-text: #f4f6fa;
+  --guru-muted: #929baa;
+  --guru-green: #08a77b;
+  --guru-blue: #5578f5;
+
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  overflow: hidden;
+  background: var(--guru-bg);
+  color: var(--guru-text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+.guru-page *,
+.guru-page *::before,
+.guru-page *::after {
+  box-sizing: border-box;
+}
+
+.guru-page h1,
+.guru-page h2,
+.guru-page p {
+  margin-top: 0;
+}
+
+.guru-page a {
+  text-decoration: none;
+}
+
+.guru-page button,
+.guru-page input {
+  font: inherit;
+}
+
+/* SIDEBAR */
+.guru-page .guru-sidebar {
+  width: 225px;
+  min-width: 225px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 14px;
+  background: var(--guru-sidebar);
+  border-right: 1px solid var(--guru-border);
+  overflow-y: auto;
+}
+
+.guru-page .guru-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 5px 28px;
+}
+
+.guru-page .guru-brand-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #4268ed;
+  color: white;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.guru-page .guru-brand strong,
+.guru-page .guru-brand span {
+  display: block;
+}
+
+.guru-page .guru-brand strong {
+  color: white;
+  font-size: 13px;
+}
+
+.guru-page .guru-brand span {
+  color: var(--guru-muted);
+  font-size: 9px;
+}
+
+.guru-page .guru-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.guru-page .guru-menu a {
+  min-height: 37px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 11px;
+  border-radius: 6px;
+  color: #c5ccd7;
+  font-size: 11px;
+  transition: background 0.2s;
+}
+
+.guru-page .guru-menu a:hover {
+  background: #303945;
+  color: white;
+}
+
+.guru-page .guru-menu a.active {
+  background: var(--guru-blue);
+  color: white;
+  font-weight: 700;
+}
+
+.guru-page .guru-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid #343b46;
+}
+
+.guru-page .guru-sidebar-bottom a {
+  display: block;
+  padding: 10px;
+  color: #c5ccd7;
+  font-size: 11px;
+}
+
+.guru-page .guru-sidebar-bottom button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 5px;
+  background: #c51d25;
+  color: white;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+/* AREA UTAMA */
+.guru-page .guru-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  background: var(--guru-bg);
+}
+
+.guru-page .guru-topbar {
+  height: 68px;
+  width: 100%;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #1d1e24;
+  border-bottom: 1px solid var(--guru-border);
+}
+
+.guru-page .guru-search {
+  width: min(300px, 45%);
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #303540;
+  border-radius: 20px;
+  background: #252831;
+  color: #80a7ff;
+}
+
+.guru-page .guru-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: white;
+  font-size: 11px;
+}
+
+.guru-page .guru-search input::placeholder {
+  color: #929baa;
+}
+
+.guru-page .guru-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.guru-page .guru-profile button {
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: #dce5f5;
+  cursor: pointer;
+}
+
+.guru-page .guru-profile-info {
+  padding-left: 15px;
+  border-left: 1px solid #414650;
+  text-align: right;
+}
+
+.guru-page .guru-profile-info strong,
+.guru-page .guru-profile-info span {
+  display: block;
+}
+
+.guru-page .guru-profile-info strong {
+  font-size: 11px;
+}
+
+.guru-page .guru-profile-info span {
+  color: #08b58a;
+  font-size: 9px;
+}
+
+.guru-page .guru-avatar {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #344d79;
+  color: white;
+  font-weight: 700;
+}
+
+/* KONTEN */
+.guru-page .guru-content {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.guru-page .guru-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.guru-page .guru-heading h1 {
+  margin-bottom: 5px;
+  color: white;
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 700;
+}
+
+.guru-page .guru-heading p {
+  margin-bottom: 0;
+  color: var(--guru-muted);
+  font-size: 11px;
+}
+
+.guru-page .guru-heading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.guru-page .btn-outline,
+.guru-page .btn-green {
+  min-height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 13px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.guru-page .btn-outline {
+  border: 1px solid #454b57;
+  background: #22252d;
+  color: white;
+}
+
+.guru-page .btn-green {
+  background: #008b66;
+  color: white;
+}
+
+/* KARTU STATISTIK */
+.guru-page .guru-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 18px;
+}
+
+.guru-page .guru-stat-card {
+  min-width: 0;
+  min-height: 130px;
+  padding: 15px;
+  border: 1px solid var(--guru-border);
+  border-radius: 7px;
+  background: var(--guru-panel);
+}
+
+.guru-page .stat-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 9px;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+.guru-page .stat-icon.green {
+  background: #064b3b;
+  color: #20d5a2;
+}
+
+.guru-page .stat-icon.blue {
+  background: #273c83;
+  color: #8daaff;
+}
+
+.guru-page .stat-icon.red {
+  background: #512d31;
+  color: #ff8c8c;
+}
+
+.guru-page .stat-icon.dark {
+  background: #26384a;
+  color: #91b9e9;
+}
+
+.guru-page .guru-stat-card > span,
+.guru-page .guru-stat-card > strong,
+.guru-page .guru-stat-card > small {
+  display: block;
+}
+
+.guru-page .guru-stat-card > span {
+  color: #b9bec8;
+  font-size: 10px;
+}
+
+.guru-page .guru-stat-card > strong {
+  margin: 2px 0;
+  color: white;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.guru-page .guru-stat-card > small {
+  color: #818995;
+  font-size: 9px;
+}
+
+/* PANEL */
+.guru-page .guru-middle {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr);
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.guru-page .guru-panel {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--guru-border);
+  border-radius: 7px;
+  background: var(--guru-panel);
+}
+
+.guru-page .guru-panel-header {
+  min-height: 48px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--guru-border);
+}
+
+.guru-page .guru-panel-header h2 {
+  margin: 0;
+  color: #f1f3f7;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.guru-page .guru-panel-header p {
+  margin: 4px 0 0;
+  color: var(--guru-muted);
+  font-size: 9px;
+}
+
+.guru-page .guru-panel-header a {
+  color: #31c99b;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+/* KELAS */
+.guru-page .kelas-list {
+  min-height: 220px;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 11px;
+}
+
+.guru-page .kelas-card {
+  min-width: 0;
+  min-height: 95px;
+  display: flex;
+  overflow: hidden;
+  border: 1px solid #3a3d45;
+  border-radius: 6px;
+  background: #1a1b20;
+}
+
+.guru-page .kelas-cover {
+  width: 38%;
+  min-width: 70px;
+  padding: 10px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(145deg, #006d59, #073e36);
+}
+
+.guru-page .kelas-cover span {
+  color: #b5e8d9;
+  font-size: 7px;
+}
+
+.guru-page .kelas-cover strong {
+  color: white;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.guru-page .kelas-info {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+.guru-page .kelas-info strong {
+  color: white;
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.guru-page .kelas-info span {
+  color: var(--guru-muted);
+  font-size: 9px;
+}
+
+.guru-page .kelas-progress,
+.guru-page .performa-bar {
+  width: 100%;
+  height: 5px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #33363d;
+}
+
+.guru-page .kelas-progress i,
+.guru-page .performa-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 10px;
+  background: var(--guru-green);
+}
+
+/* TUGAS */
+.guru-page .tugas-list {
+  padding: 7px 14px;
+}
+
+.guru-page .tugas-item {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 0;
+  border-bottom: 1px solid #292a30;
+}
+
+.guru-page .tugas-avatar {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #263b60;
+  color: #a8c8ff;
+}
+
+.guru-page .tugas-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.guru-page .tugas-item-info strong,
+.guru-page .tugas-item-info span,
+.guru-page .tugas-item-info small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.guru-page .tugas-item-info strong {
+  color: white;
+  font-size: 10px;
+}
+
+.guru-page .tugas-item-info span {
+  margin-top: 3px;
+  color: #a0a6b1;
+  font-size: 9px;
+}
+
+.guru-page .tugas-item-info small {
+  margin-top: 3px;
+  color: #737d89;
+  font-size: 8px;
+}
+
+.guru-page .status-tag {
+  flex-shrink: 0;
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 8px;
+}
+
+.guru-page .status-tag.aktif {
+  background: #123c32;
+  color: #48d6a9;
+}
+
+.guru-page .status-tag.selesai {
+  background: #25355a;
+  color: #8eafff;
+}
+
+.guru-page .tugas-link {
+  display: block;
+  margin: 5px 14px 13px;
+  padding: 9px;
+  border: 1px solid #485b9b;
+  border-radius: 5px;
+  color: #9bb1ff;
+  text-align: center;
+  font-size: 9px;
+}
+
+/* PERFORMA */
+.guru-page .performa-panel {
+  margin-bottom: 22px;
+}
+
+.guru-page .performa-list {
+  padding: 17px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.guru-page .performa-item {
+  min-width: 0;
+}
+
+.guru-page .performa-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.guru-page .performa-title strong {
+  overflow: hidden;
+  color: white;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.guru-page .performa-title span {
+  color: var(--guru-muted);
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.guru-page .panel-label {
+  color: #3ed1a4;
+  font-size: 9px;
+}
+
+.guru-page .empty-data {
+  grid-column: 1 / -1;
+  padding: 18px 0;
+  color: var(--guru-muted);
+  font-size: 10px;
+}
+
+.guru-page .guru-message {
+  color: #9fb7ff;
+}
+
+.guru-page .guru-error {
+  padding: 12px;
+  border-radius: 6px;
+  background: #3b2024;
+  color: #ff8585;
+}
+
+/* FOOTER */
+.guru-page .guru-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 0;
+  border-top: 1px solid var(--guru-border);
+  color: #7f8792;
+  font-size: 9px;
+}
+
+/* TABLET */
+@media (max-width: 1100px) {
+  .guru-page .guru-sidebar {
+    width: 195px;
+    min-width: 195px;
+  }
+
+  .guru-page .guru-content {
+    padding: 20px;
+  }
+
+  .guru-page .guru-middle {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .guru-page {
+    display: block;
+    overflow: visible;
+  }
+
+  .guru-page .guru-sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    min-height: auto;
+    padding: 13px;
+  }
+
+  .guru-page .guru-brand {
+    padding-bottom: 14px;
+  }
+
+  .guru-page .guru-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .guru-page .guru-sidebar-bottom {
+    display: none;
+  }
+
+  .guru-page .guru-topbar {
+    height: 58px;
+    padding: 0 14px;
+  }
+
+  .guru-page .guru-search {
+    width: 55%;
+  }
+
+  .guru-page .guru-profile {
+    gap: 7px;
+  }
+
+  .guru-page .guru-profile-info {
+    display: none;
+  }
+
+  .guru-page .guru-content {
+    padding: 17px 13px;
+  }
+
+  .guru-page .guru-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .guru-page .guru-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .guru-page .guru-stat-card {
+    min-height: 115px;
+    padding: 12px;
+  }
+
+  .guru-page .kelas-list,
+  .guru-page .performa-list {
+    grid-template-columns: 1fr;
+  }
+
+  .guru-page .guru-footer {
+    flex-direction: column;
+  }
+}
