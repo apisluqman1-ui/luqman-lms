@@ -1,11 +1,5 @@
 
 import "./globals.css";
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "LMS Sekolah",
-  description: "Learning Management System",
-};
 
 export default function RootLayout({
   children,

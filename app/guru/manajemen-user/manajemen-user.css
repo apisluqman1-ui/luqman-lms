@@ -1,0 +1,693 @@
+
+.mu-layout {
+  min-height: 100vh;
+  background: #1e1e23;
+  color: #edf0f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mu-sidebar {
+  width: 261px;
+  height: 100vh;
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 10;
+  background: #20232b;
+  border-right: 1px solid #3b3e47;
+  padding: 22px 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mu-brand {
+  padding: 0 20px 27px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.mu-brand strong {
+  font-size: 12px;
+  color: #899bff;
+}
+
+.mu-brand span {
+  color: #d4d7df;
+  font-size: 10px;
+}
+
+.mu-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mu-navigation a,
+.mu-sidebar-bottom a,
+.mu-sidebar-bottom button {
+  min-height: 39px;
+  padding: 0 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #c4c8d1;
+  font-size: 11px;
+  transition: 0.2s;
+}
+
+.mu-navigation a svg,
+.mu-sidebar-bottom svg {
+  width: 15px;
+  height: 15px;
+}
+
+.mu-navigation a:hover {
+  background: #30343f;
+  color: white;
+}
+
+.mu-navigation a.active {
+  color: white;
+  background: linear-gradient(100deg, #6579ff, #7585ff);
+}
+
+.mu-sidebar-bottom {
+  margin-top: auto;
+  padding: 15px 8px 0;
+  border-top: 1px solid #454853;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mu-sidebar-bottom button {
+  border: none;
+  background: transparent;
+  color: #f07878;
+  cursor: pointer;
+  text-align: left;
+}
+
+.mu-main {
+  margin-left: 261px;
+  min-height: 100vh;
+}
+
+.mu-topbar {
+  height: 65px;
+  border-bottom: 1px solid #383b44;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  background: #202025;
+}
+
+.mu-topbar h1 {
+  color: #65dcb7;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.mu-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.mu-icon-button {
+  border: none;
+  color: #d7dbe4;
+  background: transparent;
+  cursor: pointer;
+}
+
+.mu-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-left: 1px solid #464953;
+  padding-left: 18px;
+}
+
+.mu-profile div:first-child {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  gap: 3px;
+}
+
+.mu-profile strong {
+  font-size: 10px;
+}
+
+.mu-profile span {
+  color: #b7bdc9;
+  font-size: 9px;
+}
+
+.mu-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #496a63;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.mu-content {
+  max-width: 1100px;
+  padding: 24px;
+  margin: 0 auto;
+}
+
+.mu-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.mu-stat-card {
+  min-height: 83px;
+  padding: 15px;
+  background: #141518;
+  border: 1px solid #383b44;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mu-stat-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+}
+
+.mu-stat-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.mu-stat-icon.green {
+  background: #173b32;
+  color: #68dcb5;
+}
+
+.mu-stat-icon.blue {
+  background: #282b50;
+  color: #9ca5ff;
+}
+
+.mu-stat-icon.red {
+  background: #40252a;
+  color: #ee858b;
+}
+
+.mu-stat-icon.gray {
+  background: #34363a;
+  color: #c2c8d0;
+}
+
+.mu-stat-card div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.mu-stat-card span {
+  font-size: 9px;
+  color: #aeb4c0;
+}
+
+.mu-stat-card strong {
+  font-size: 17px;
+  color: #f4f5f8;
+}
+
+.mu-table-card {
+  background: #17181c;
+  border: 1px solid #353942;
+  border-radius: 9px;
+  overflow: visible;
+}
+
+.mu-toolbar {
+  min-height: 52px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #383b43;
+}
+
+.mu-search {
+  width: 40%;
+  max-width: 340px;
+  height: 32px;
+  border: 1px solid #50545e;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 9px;
+  color: #c6cbd4;
+  background: #24262d;
+}
+
+.mu-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 10px;
+}
+
+.mu-search input::placeholder {
+  color: #9ca3af;
+}
+
+.mu-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.mu-filter-wrapper {
+  position: relative;
+}
+
+.mu-filter-button,
+.mu-add-button {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 6px;
+  font-size: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.mu-filter-button {
+  background: transparent;
+  border: 1px solid #50545e;
+  color: #e0e3e9;
+}
+
+.mu-add-button {
+  border: none;
+  background: #008b68;
+  color: white;
+  font-weight: 600;
+}
+
+.mu-add-button:hover,
+.mu-save-button:hover {
+  background: #00a17a;
+}
+
+.mu-add-button span {
+  font-size: 16px;
+}
+
+.mu-filter-menu {
+  position: absolute;
+  z-index: 20;
+  top: 38px;
+  right: 0;
+  width: 135px;
+  padding: 5px;
+  background: #292c34;
+  border: 1px solid #484c57;
+  border-radius: 7px;
+  box-shadow: 0 8px 25px #0007;
+}
+
+.mu-filter-menu button {
+  display: block;
+  width: 100%;
+  padding: 9px;
+  text-align: left;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: #e6e8ed;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.mu-filter-menu button:hover {
+  background: #3b4050;
+}
+
+.mu-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.mu-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.mu-table thead {
+  background: #252831;
+}
+
+.mu-table th {
+  padding: 11px 13px;
+  color: #c8cbd3;
+  font-size: 9px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.mu-table td {
+  padding: 11px 13px;
+  border-top: 1px solid #383b43;
+  color: #dce0e8;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.mu-table tbody tr:hover {
+  background: #22252c;
+}
+
+.mu-student {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mu-student-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #292b4c;
+  color: #a7afff;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.mu-student strong,
+.mu-student span {
+  display: block;
+}
+
+.mu-student strong {
+  color: #f1f2f5;
+  font-size: 10px;
+  margin-bottom: 3px;
+}
+
+.mu-student span {
+  color: #aeb4c0;
+  font-size: 9px;
+}
+
+.mu-status {
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.mu-status.aktif {
+  color: #62d7ae;
+}
+
+.mu-status.nonaktif {
+  color: #ed858a;
+}
+
+.mu-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mu-actions button {
+  padding: 2px;
+  border: none;
+  background: transparent;
+  color: #d1d6df;
+  cursor: pointer;
+}
+
+.mu-actions button:hover {
+  color: #70e0bd;
+}
+
+.mu-empty {
+  height: 85px;
+  text-align: center !important;
+  color: #aeb4c0 !important;
+}
+
+.mu-table-footer {
+  min-height: 57px;
+  padding: 0 14px;
+  border-top: 1px solid #383b43;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #242730;
+}
+
+.mu-table-footer > span {
+  color: #b8bdc7;
+  font-size: 9px;
+}
+
+.mu-pagination {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mu-pagination button {
+  border: none;
+  background: transparent;
+  color: #dce0e8;
+  cursor: pointer;
+}
+
+.mu-pagination button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.mu-pagination span {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #515560;
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 10px;
+}
+
+.mu-error {
+  padding: 12px;
+  color: #ffaaaa;
+  background: #44272b;
+  font-size: 12px;
+}
+
+.mu-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: #0009;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.mu-modal {
+  width: 100%;
+  max-width: 430px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 23px;
+  border: 1px solid #484d58;
+  border-radius: 12px;
+  background: #252831;
+  color: #f2f4f7;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mu-modal-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.mu-modal-header h2 {
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.mu-modal-header p {
+  font-size: 11px;
+  color: #aeb4c0;
+  margin: 0;
+}
+
+.mu-modal-header button {
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.mu-modal label {
+  font-size: 11px;
+  color: #d9dde5;
+}
+
+.mu-modal input {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #505562;
+  border-radius: 6px;
+  outline: none;
+  background: #1c1f26;
+  color: white;
+  font-size: 12px;
+}
+
+.mu-modal input:focus {
+  border-color: #65dcb7;
+}
+
+.mu-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.mu-modal-actions button {
+  padding: 10px 17px;
+  border-radius: 6px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.mu-cancel-button {
+  border: 1px solid #565b67;
+  background: transparent;
+  color: white;
+}
+
+.mu-save-button {
+  border: none;
+  background: #008b68;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .mu-sidebar {
+    width: 205px;
+  }
+
+  .mu-main {
+    margin-left: 205px;
+  }
+
+  .mu-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .mu-sidebar {
+    width: 58px;
+    padding: 15px 5px;
+  }
+
+  .mu-brand {
+    padding: 0 5px 20px;
+  }
+
+  .mu-brand span,
+  .mu-navigation a:not(.active),
+  .mu-navigation a.active,
+  .mu-sidebar-bottom a,
+  .mu-sidebar-bottom button {
+    font-size: 0;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .mu-navigation a svg,
+  .mu-sidebar-bottom svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .mu-main {
+    margin-left: 58px;
+  }
+
+  .mu-content {
+    padding: 14px;
+  }
+
+  .mu-topbar {
+    padding: 0 13px;
+  }
+
+  .mu-topbar h1 {
+    font-size: 13px;
+  }
+
+  .mu-profile div:first-child,
+  .mu-icon-button {
+    display: none;
+  }
+
+  .mu-stat-grid {
+    gap: 9px;
+  }
+
+  .mu-stat-card {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .mu-stat-card strong {
+    font-size: 15px;
+  }
+
+  .mu-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .mu-search {
+    width: 100%;
+    max-width: none;
+  }
+
+  .mu-toolbar-actions {
+    justify-content: space-between;
+  }
+}
